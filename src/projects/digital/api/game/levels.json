@@ -1,0 +1,164 @@
+{
+  "levels": [
+    {
+      "levelId": "lvl_01_not",
+      "name": "Level 1: Introduction to Inversion",
+      "description": "Output the exact opposite of the input. Use a NOT gate.",
+      "difficulty": "Beginner",
+      "allowedComponents": ["Switch", "LED", "NOTGate", "WiringTool", "DigitalNode"],
+      "inputCount": 1,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0], "out": [1] },
+        { "in": [1], "out": [0] }
+      ]
+    },
+    {
+      "levelId": "lvl_02_and",
+      "name": "Level 2: The Logic of AND",
+      "description": "Output HIGH only when BOTH inputs are HIGH.",
+      "difficulty": "Beginner",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0], "out": [0] },
+        { "in": [0, 1], "out": [0] },
+        { "in": [1, 0], "out": [0] },
+        { "in": [1, 1], "out": [1] }
+      ]
+    },
+    {
+      "levelId": "lvl_03_or",
+      "name": "Level 3: Choices, Choices",
+      "description": "Output HIGH when AT LEAST ONE input is HIGH.",
+      "difficulty": "Beginner",
+      "allowedComponents": ["Switch", "LED", "ORGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0], "out": [0] },
+        { "in": [0, 1], "out": [1] },
+        { "in": [1, 0], "out": [1] },
+        { "in": [1, 1], "out": [1] }
+      ]
+    },
+    {
+      "levelId": "lvl_04_nand_builder",
+      "name": "Level 4: Universal NAND",
+      "description": "Build a NAND gate without using the actual NAND gate! (Use AND + NOT).",
+      "difficulty": "Intermediate",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "NOTGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0], "out": [1] },
+        { "in": [0, 1], "out": [1] },
+        { "in": [1, 0], "out": [1] },
+        { "in": [1, 1], "out": [0] }
+      ]
+    },
+    {
+      "levelId": "lvl_05_xor_logic",
+      "name": "Level 5: The Missing XOR",
+      "description": "Output HIGH only when inputs are DIFFERENT. You cannot use an XOR gate.",
+      "difficulty": "Intermediate",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "ORGate", "NOTGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0], "out": [0] },
+        { "in": [0, 1], "out": [1] },
+        { "in": [1, 0], "out": [1] },
+        { "in": [1, 1], "out": [0] }
+      ]
+    },
+    {
+      "levelId": "lvl_06_majority",
+      "name": "Level 6: Majority Rules",
+      "description": "Output HIGH if 2 or more of the 3 inputs are HIGH.",
+      "difficulty": "Intermediate",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "ORGate", "WiringTool", "DigitalNode"],
+      "inputCount": 3,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0, 0], "out": [0] },
+        { "in": [0, 0, 1], "out": [0] },
+        { "in": [0, 1, 0], "out": [0] },
+        { "in": [0, 1, 1], "out": [1] },
+        { "in": [1, 0, 0], "out": [0] },
+        { "in": [1, 0, 1], "out": [1] },
+        { "in": [1, 1, 0], "out": [1] },
+        { "in": [1, 1, 1], "out": [1] }
+      ]
+    },
+    {
+      "levelId": "lvl_07_half_adder",
+      "name": "Level 7: Half Adder",
+      "description": "Add two 1-bit numbers. Top LED is Sum, Bottom LED is Carry.",
+      "difficulty": "Advanced",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "XORGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 2,
+      "truthTable": [
+        { "in": [0, 0], "out": [0, 0] },
+        { "in": [0, 1], "out": [1, 0] },
+        { "in": [1, 0], "out": [1, 0] },
+        { "in": [1, 1], "out": [0, 1] }
+      ]
+    },
+    {
+      "levelId": "lvl_08_full_adder",
+      "name": "Level 8: Full Adder",
+      "description": "Add three 1-bit numbers (A, B, Carry-In). Top LED is Sum, Bottom LED is Carry-Out.",
+      "difficulty": "Advanced",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "ORGate", "XORGate", "WiringTool", "DigitalNode"],
+      "inputCount": 3,
+      "outputCount": 2,
+      "truthTable": [
+        { "in": [0, 0, 0], "out": [0, 0] },
+        { "in": [0, 0, 1], "out": [1, 0] },
+        { "in": [0, 1, 0], "out": [1, 0] },
+        { "in": [0, 1, 1], "out": [0, 1] },
+        { "in": [1, 0, 0], "out": [1, 0] },
+        { "in": [1, 0, 1], "out": [0, 1] },
+        { "in": [1, 1, 0], "out": [0, 1] },
+        { "in": [1, 1, 1], "out": [1, 1] }
+      ]
+    },
+    {
+      "levelId": "lvl_09_mux_21",
+      "name": "Level 9: 2-to-1 Multiplexer",
+      "description": "Create a MUX using logic gates. S (bottom switch) selects between A (top) and B (middle).",
+      "difficulty": "Advanced",
+      "allowedComponents": ["Switch", "LED", "ANDGate", "ORGate", "NOTGate", "WiringTool", "DigitalNode"],
+      "inputCount": 3,
+      "outputCount": 1,
+      "truthTable": [
+        { "in": [0, 0, 0], "out": [0] },
+        { "in": [1, 0, 0], "out": [1] },
+        { "in": [0, 1, 0], "out": [0] },
+        { "in": [1, 1, 0], "out": [1] },
+        { "in": [0, 0, 1], "out": [0] },
+        { "in": [1, 0, 1], "out": [0] },
+        { "in": [0, 1, 1], "out": [1] },
+        { "in": [1, 1, 1], "out": [1] }
+      ]
+    },
+    {
+      "levelId": "lvl_10_memory",
+      "name": "Level 10: The SR Latch",
+      "description": "Build memory! Create an SR Latch using NOR gates. Top switch is R, Bottom is S. Top LED is Q, Bottom is Q'.",
+      "difficulty": "Advanced",
+      "allowedComponents": ["Switch", "LED", "NORGate", "WiringTool", "DigitalNode"],
+      "inputCount": 2,
+      "outputCount": 2,
+      "truthTable": [
+        { "in": [1, 0], "out": [0, 1] },
+        { "in": [0, 0], "out": [0, 1] },
+        { "in": [0, 1], "out": [1, 0] },
+        { "in": [0, 0], "out": [1, 0] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node ./build/scripts/build.js src/projects/digital/site",
+  "outputDirectory": "build/site"
+}
